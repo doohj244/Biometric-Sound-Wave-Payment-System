@@ -305,7 +305,6 @@
     )
   )
 )
-
 ;; Check if user exists and is active
 (define-read-only (is-user-active (user-id principal))
   (match (map-get? user-profiles { user-id: user-id })
