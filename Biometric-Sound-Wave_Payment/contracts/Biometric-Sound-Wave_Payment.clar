@@ -114,7 +114,6 @@
     false
   )
 )
-
 ;; Calculate similarity score between acoustic patterns
 (define-private (calculate-similarity (freq1 (list 10 uint)) (freq2 (list 10 uint)) (amp1 (list 10 uint)) (amp2 (list 10 uint)))
   (let (
