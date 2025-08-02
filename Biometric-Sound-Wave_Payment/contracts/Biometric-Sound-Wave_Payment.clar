@@ -282,7 +282,6 @@
     )
   )
 )
-
 ;; Update system fee rate (only contract owner)
 (define-public (update-fee-rate (new-rate uint))
   (begin
