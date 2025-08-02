@@ -264,7 +264,6 @@
     )
   )
 )
-
 ;; Emergency deactivate user (only contract owner)
 (define-public (deactivate-user (user-id principal))
   (begin
