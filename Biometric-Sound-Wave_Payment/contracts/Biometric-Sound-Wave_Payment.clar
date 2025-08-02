@@ -142,7 +142,6 @@
 (define-private (abs-diff (a uint) (b uint))
   (if (>= a b) (- a b) (- b a))
 )
-
 ;; Process payment with acoustic authentication
 (define-public (process-payment 
   (to-user principal) 
