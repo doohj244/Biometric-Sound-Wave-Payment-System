@@ -208,7 +208,6 @@
     )
   )
 )
-
 ;; Get user profile
 (define-read-only (get-user-profile (user-id principal))
   (map-get? user-profiles { user-id: user-id })
